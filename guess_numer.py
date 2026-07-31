@@ -1,4 +1,4 @@
- from random import randint
+from random import randint
 
 # 初始化数据
 min_num = 1
