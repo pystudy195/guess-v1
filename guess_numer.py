@@ -35,4 +35,4 @@ while guess_count < max_chance:
 
 if guess_count >= max_chance and user_input != target:
     print(f"\n机会全部用完，正确数字是：{target}")
-print(f"本局历史最少猜测次数：{best_record}")
+print(f"本局历史最少猜测次数：{best_record}")                  
